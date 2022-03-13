@@ -2,7 +2,7 @@ Welcome to the Q.R.M wiki!
 
 # Main QRM components
 
-![](https://github.com/final-israel/qrm/blob/docs/docs/main_qrm_diagram.png)
+![](https://github.com/final-israel/qrm/blob/main/docs/main_qrm_diagram.png)
 
 ## Clients-side
 1. QRM client - get in resource queue, check resource queue status, leave resource queue, or release the resource. 
